@@ -1,4 +1,4 @@
-fastapi[all]==0.115.0
+fastapi[all]==0.135.1
 uvicorn[standard]==0.41.0
 SQLAlchemy==2.0.29
 asyncpg==0.31.0
