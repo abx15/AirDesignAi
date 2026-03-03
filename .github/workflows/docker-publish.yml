@@ -83,7 +83,7 @@ jobs:
             type=raw,value=develop,enable={{is_default_branch}}
 
       - name: Build and test backend image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v6
         with:
           context: ./backend
           file: ./backend/Dockerfile.prod
@@ -102,7 +102,7 @@ jobs:
 
       - name: Build and push backend image
         if: github.event_name != 'pull_request'
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v6
         with:
           context: ./backend
           file: ./backend/Dockerfile.prod
@@ -166,7 +166,7 @@ jobs:
             type=raw,value=develop,enable={{is_default_branch}}
 
       - name: Build and test frontend image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v6
         with:
           context: ./frontend
           file: ./frontend/Dockerfile.prod
@@ -185,7 +185,7 @@ jobs:
 
       - name: Build and push frontend image
         if: github.event_name != 'pull_request'
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v6
         with:
           context: ./frontend
           file: ./frontend/Dockerfile.prod
